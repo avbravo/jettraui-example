@@ -86,7 +86,7 @@
             <scope>test</scope>
         </dependency>
         <dependency>
-            <groupId>com.jmoordb.flowbite.framework</groupId>
+            <groupId>com.jettraui</groupId>
             <artifactId>jettraui</artifactId>
             <version>1.0.0-SNAPSHOT</version>
         </dependency>
